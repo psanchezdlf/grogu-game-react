@@ -1,8 +1,8 @@
-# ¡Cuidado con Grogu! - Juego React
+# 🍪¡Cuidado con Grogu! - Juego React
 
 Práctica de clase con React para trabajar estado, props y routing. Tu misión es proteger el cargamento mientras Grogu avanza por el tablero. Si llega al final, ganas. Si se come todo, pierdes.🍪
 
-## Características
+## ✨ Características
 
 - Tiradas de dado con resultado aleatorio
 - Progreso visual del tablero
@@ -10,39 +10,39 @@ Práctica de clase con React para trabajar estado, props y routing. Tu misión e
 - Personalización de nombre
 - Contador de tiradas
 
-## Stack
+## 🚀 Stack Tecnológico
 
 - React + Vite
 - React Router
 - Sass
 - OGL (fondo de galaxia)
 
-## Aprendizajes
+## 📚 Aprendizajes
 
 - Gestión de estado en React
 - Componentización y props
 - Rutas con React Router
 - Estilos y layout con Sass
 
-## Créditos
+## 🎨 Créditos
 
 - Fondo de galaxia basado en un componente de ReactBits.
 
-## Cómo ejecutar
+## ▶️ Cómo ejecutar el proyecto
 
 ```bash
 npm install
 npm run dev
 ```
 
-## Build
+## 📦 Build
 
 ```bash
 npm run build
 npm run preview
 ```
 
-## Deploy
+## 📌 Deploy
 
 ```bash
 npm run deploy
